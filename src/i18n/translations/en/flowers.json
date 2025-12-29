@@ -1,0 +1,9 @@
+{
+    "title": "Flowers",
+    "yourFlowers": "Your Flowers",
+    "addFlowers" : "Buy Flowers",
+    "flowersQuantity" : "",
+    "note": "Note: 1 purchase will add 50 flowers.",
+    "loadingProducts": "Loading products...",
+    "noProducts": "No products available."
+}

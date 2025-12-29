@@ -1,0 +1,33 @@
+{
+  "title": "प्रोफ़ाइल विवरण",
+  "firstNamePlaceholder": "पहला नाम दर्ज करें",
+  "lastNamePlaceholder": "अंतिम नाम दर्ज करें",
+  "genderPlaceholder": "अपना लिंग चुनें",
+  "birthDay": "अपनी जन्मतिथि चुनें",
+  "confirm": "पुष्टि करें",
+  "editProfile": "प्रोफ़ाइल संपादित करें",
+  "qAndA": "प्रश्न और उत्तर",
+  "photos": "फोटो",
+  "videos": "वीडियो",
+  "details": "विवरण",
+  "detailedProfiles": "क्या आप जानते हैं कि विस्तृत प्रोफाइल में अधिक तारीखें मिलती हैं?",
+  "detailedProfilesDescription": "हम आपको एक उदाहरण उत्तर के साथ शुरुआत करने में भी मदद करेंगे।",
+  "addPrompt": "एक संकेत जोड़ें",
+  "beforeDate": "इससे पहले कि हम डेट पर जाएं, आपको पता होना चाहिए...",
+  "introvertText": "मैं थोड़ा अंतर्मुखी हूं। अगर मैं शांत दिखता हूं, तो इसका मतलब यह नहीं है कि मैं अच्छा समय नहीं बिता रहा हूं।",
+  "done": "हो गया",
+  "saveChanges": "परिवर्तनों को सुरक्षित करें",
+  "label": {
+    "firstName": "पहला नाम",
+    "lastName": "अंतिम नाम",
+    "phoneNumber": "फ़ोन नंबर",
+    "dateOfBirth": "जन्म तिथि",
+    "email": "ईमेल",
+    "addPrompt": "एक संकेत जोड़ें"
+  },
+  "validation": {
+    "firstNameRequired": "पहला नाम खाली नहीं हो सकता",
+    "lastNameRequired": "अंतिम नाम खाली नहीं हो सकता",
+    "phoneNumberInvalid": "कृपया एक मान्य फ़ोन नंबर दर्ज करें"
+  }  
+}

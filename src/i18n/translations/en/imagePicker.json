@@ -1,0 +1,10 @@
+{
+    "uploadPhoto": "Upload Photo",
+    "chooseOption": "Choose an option",
+    "takePhoto": "Take Photo",
+    "chooseFromLibrary": "Choose from Library",
+    "cancel": "Cancel",
+    "userCancelled": "User cancelled image picker",
+    "errorOccurred": "An error occurred"
+  }
+  

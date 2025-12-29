@@ -1,0 +1,88 @@
+{
+  "terms_heading": "Terms & Conditions",
+  "terms": [
+    {
+      "title": "1. Introduction",
+      "body": "Welcome to F&B Social, a platform that connects individuals in the food and beverage (F&B) industry—specifically live entertainers—with customers seeking memorable experiences. By using the app, you agree to these Terms & Conditions (“Terms”). If you disagree, please do not use the app."
+    },
+    {
+      "title": "2. User Roles",
+      "body": "F&B Social supports two user types:\n- F&B Entertainers: Individuals offering live entertainment at venues such as restaurants, lounges, clubs, and other F&B establishments.\n- Customers: Users looking to discover and connect with entertainers for live experiences at these venues."
+    },
+    {
+      "title": "3. Eligibility",
+      "body": "You must be at least 18 years of age to register or use the app."
+    },
+    {
+      "title": "4. No Tolerance Policy",
+      "body": "There is no tolerance for objectionable content or abusive users on F&B Social. Any content or behavior deemed abusive, harmful, or inappropriate may result in removal of the content and suspension or termination of the user account."
+    },
+    {
+      "title": "5. User Responsibilities",
+      "body": "Users are responsible for all content they upload and the interactions they initiate. Content must be respectful and not violate any laws or platform rules. F&B Social reserves the right to moderate, remove, or restrict content and access if necessary."
+    },
+    {
+      "title": "6. Matching & Messaging",
+      "body": "Users may browse suggested profiles. When two users show mutual interest, messaging is enabled. F&B Social only facilitates introductions and is not responsible for offline outcomes."
+    },
+    {
+      "title": "7. Live Status (“Entertaining Now”)",
+      "body": "F&B Entertainers can update their status to show they are currently performing or available at a venue. This feature helps Customers discover real-time opportunities but is based on self-declared status."
+    },
+    {
+      "title": "8. Intellectual Property",
+      "body": "All platform branding, design, and technology are the property of F&B Social. Users may not reuse or reproduce without permission."
+    },
+    {
+      "title": "9. Suspension of Accounts",
+      "body": "F&B Social may suspend or terminate accounts for violations of these Terms, misuse, or behavior that harms the community."
+    },
+    {
+      "title": "10. Liability Disclaimer",
+      "body": "F&B Social provides a platform to connect users. We are not responsible for individual behavior or any outcomes from real-world engagements."
+    },
+    {
+      "title": "11. Amendments",
+      "body": "We may update these Terms from time to time. Continued use of the app implies agreement with the latest version."
+    }
+  ],
+  "privacy_heading": "Privacy Policy",
+  "privacy": [
+    {
+      "title": "1. Information We Collect",
+      "body": "- Profile Data: Name, birthdate, gender, photos, preferences, and selected role.\n- Location Data: With permission, your location is only collected and displayed when you manually choose to check in. Location sharing is always optional and never automatic.\n- Usage Data: Interactions with the app, screen views, and feature engagement metrics."
+    },
+    {
+      "title": "2. How We Use Your Information",
+      "body": "- To match users based on preferences and proximity\n- To power features like “Entertaining Now”\n- To improve our platform and user experience"
+    },
+    {
+      "title": "3. Third-Party Logins",
+      "body": "If you sign in using services like Facebook or Google, we may collect name, profile photo, or phone number, depending on permissions granted by those services."
+    },
+    {
+      "title": "4. Data Sharing",
+      "body": "We do not sell personal data. Information is shared only with:\n- Service providers essential for app operations\n- Authorities if required by law\n- Other users, but only for entertainers who actively go live or turn on entertaining mode, as they will be visible on the map. Regular users’ locations are not shared on the map.\nYou may also block other users to restrict their visibility and interaction with you."
+    },
+    {
+      "title": "5. Your Rights",
+      "body": "- Edit or delete your account at any time\n- Request access to or deletion of your data\n- Control notification settings"
+    },
+    {
+      "title": "6. Data Security",
+      "body": "We implement security measures to protect your information, though no system is completely foolproof."
+    },
+    {
+      "title": "7. Age Restriction",
+      "body": "The app is intended for individuals aged 18 and above, in line with our App Store rating. We do not knowingly collect data from anyone under 18."
+    },
+    {
+      "title": "8. Changes to This Policy",
+      "body": "We may revise this policy from time to time. You will be informed of material updates."
+    },
+    {
+      "title": "9. Contact",
+      "body": "For questions or concerns, contact: TBA"
+    }
+  ]
+}

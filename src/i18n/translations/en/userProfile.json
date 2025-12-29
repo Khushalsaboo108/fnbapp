@@ -1,0 +1,26 @@
+{
+    "profile": {
+      "now_entertaining": "Entertaining Now",
+      "location": {
+        "pub_name": "At The Westerner Pub",
+        "address": "374 Lowland Road",
+        "time": "Time: 8 PM - 11 PM"
+      },
+      "age": "years old",
+      "about": {
+        "title": "About",
+        "description": "A good listener. I love having a good talk to know each other's side."
+      },
+      "prompts": {
+        "title": "My Prompts"
+      },
+      "more_from": "More from",
+      "block_account": "Block User",
+      "report_account": "Report User",
+      "confirm_block": "Are you sure you want to block this user?"
+    },
+    "common": {
+      "refreshing": "Refreshing..."
+    }
+  }
+  

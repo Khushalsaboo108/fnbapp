@@ -1,0 +1,10 @@
+{
+  "reportAccountHeader": "Report Account",
+  "reportPrompt": "Let us know why you're reporting this user",
+  "spamScam": "It’s spam or a scam",
+  "harassment": "It’s harassment",
+  "hacked": "This account has been hacked",
+  "somethingElse": "It’s something else",
+  "describe": "Please describe...",
+  "confirmButton": "Confirm"
+}

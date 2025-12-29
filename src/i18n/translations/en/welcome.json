@@ -1,0 +1,15 @@
+{
+    "headerText": "Welcome to F&B Social.",
+    "subText": "Please follow these House Rules.",
+    "rules": {
+        "title1": "Be yourself.",
+        "description1": "Make sure your photos, age, and bio are true to who you are.",
+        "title2": "Stay safe.",
+        "description2": "Don’t be too quick to give out personal information. Enjoy Safely",
+        "title3": "Play it cool.",
+        "description3": "Respect others and treat them as you would like to be treated.",
+        "title4": "Be proactive.",
+        "description4": "Always report bad behavior."
+    },
+    "IAgree": "I Agree!"
+}

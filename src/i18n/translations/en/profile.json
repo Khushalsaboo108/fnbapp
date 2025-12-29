@@ -1,0 +1,33 @@
+{
+  "title": "Profile details",
+  "firstNamePlaceholder": "Enter your first Name",
+  "lastNamePlaceholder": "Enter your last Name",
+  "genderPlaceholder": "Select your gender",
+  "birthDay": "Choose your birthday date",
+  "confirm": "Confirm",
+  "editProfile": "Edit Profile",
+  "qAndA": "Q&A",
+  "photos": "Photos",
+  "videos": "Videos",
+  "details": "Details",
+  "detailedProfiles": "Did you know detailed profiles get more Likes and Connections?",
+  "detailedProfilesDescription": "We'll even help you get started with an example answer.",
+  "addPrompt": "Add a Prompt",
+  "beforeDate": "Before we go on a date, you should know...",
+  "introvertText": "I'm a little introvert. If I seem quiet, it doesn't mean I'm not having a good time.",
+  "done": "Done",
+  "saveChanges": "Save Changes",
+  "label": {
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phoneNumber": "Phone Number",
+    "dateOfBirth": "Date of Birth",
+    "email": "Email",
+    "addPrompt": "Add a Prompt"
+  },
+  "validation": {
+    "firstNameRequired": "First name can't be empty",
+    "lastNameRequired": "Last name can't be empty",
+    "phoneNumberInvalid": "Please enter a valid phone number"
+  }
+}

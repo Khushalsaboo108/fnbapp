@@ -1,0 +1,9 @@
+{
+  "uploadPhoto": "फोटो अपलोड करें",
+  "chooseOption": "एक विकल्प चुनें",
+  "takePhoto": "फोटो लें",
+  "chooseFromLibrary": "लाइब्रेरी से चुनें",
+  "cancel": "रद्द करें",
+  "userCancelled": "उपयोगकर्ता ने छवि पिकर रद्द कर दिया",
+  "errorOccurred": "एक त्रुटि हुई"
+}

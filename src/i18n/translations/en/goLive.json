@@ -1,0 +1,9 @@
+{
+  "venue": "Venue",
+  "address": "Address",
+  "landmark": "Landmark",
+  "liveStart": "Entertaining Now Start Time",
+  "liveEnd": "Entertaining Now End Time",
+  "selectTime": "Select time",
+  "goLive": "Turn On Entertaining Now"
+}

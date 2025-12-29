@@ -1,0 +1,10 @@
+{
+    "preferredGender": "Preferred gender",
+    "description": "Choose the gender you'd like to connect with for unforgettable nights in the F&B scene.",
+    "next": "Next",
+    "genders": {
+        "female": "Woman",
+        "male": "Man",
+        "everyone": "Everyone"
+    }
+}
